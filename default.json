@@ -48,6 +48,25 @@
       "groupName": "Python runtime",
       "groupSlug": "python-runtime",
       "automerge": false
+    },
+    {
+      "description": "Docker images: no release-age wait. Floating tags (python:3.12-slim, node:26-alpine) are re-pushed on every rebuild, so their timestamp never ages past minimumReleaseAge and base images would never update",
+      "matchDatasources": ["docker"],
+      "minimumReleaseAge": null
+    },
+    {
+      "description": "Vite majors together with its plugins, which peer-depend on the matching vite major",
+      "matchUpdateTypes": ["major"],
+      "matchPackageNames": ["vite", "/^@vitejs\\//"],
+      "groupName": "vite",
+      "groupSlug": "vite-major"
+    },
+    {
+      "description": "i18next majors together with react-i18next, which peer-depends on the matching i18next major",
+      "matchUpdateTypes": ["major"],
+      "matchPackageNames": ["i18next", "react-i18next"],
+      "groupName": "i18next",
+      "groupSlug": "i18next-major"
     }
   ]
 }
