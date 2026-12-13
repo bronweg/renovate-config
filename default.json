@@ -41,6 +41,13 @@
       "description": "Major updates: one PR each, manual review",
       "matchUpdateTypes": ["major"],
       "automerge": false
+    },
+    {
+      "description": "Python runtime (setup-python versions, python base images): own group, manual review",
+      "matchDepNames": ["python"],
+      "groupName": "Python runtime",
+      "groupSlug": "python-runtime",
+      "automerge": false
     }
   ]
 }
